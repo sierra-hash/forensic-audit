@@ -42,6 +42,3 @@ Utilize somente em computadores próprios ou autorizados. A ferramenta não real
 
 Os achados são indicadores de triagem, não provas de infecção ou laudos periciais. A base de ameaças offline é limitada. Algumas consultas dependem de permissões, componentes disponíveis e versão do Windows.
 
-## Status do projeto
-
-Versão 4.2 — em desenvolvimento. A coleta foi testada em Windows 10; a homologação em outras versões e arquiteturas permanece pendente.
