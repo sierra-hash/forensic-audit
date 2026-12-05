@@ -1,0 +1,9 @@
+[
+ {"id":"SEC-FW-001","item":"Firewall desativado","score":65,"confidence":"Alta","why":"Perfil configurado sem firewall; pode nao estar em uso.","recommendation":"Revisar perfil ativo e politica de rede."},
+ {"id":"SEC-AV-001","item":"Defender sem protecao em tempo real","score":40,"confidence":"Alta","why":"Defender informa protecao desativada no modo normal; nao comprova infeccao.","recommendation":"Verificar antivirus alternativo e politica administrativa."},
+ {"id":"SEC-IOC-001","item":"Hash presente na lista local de indicadores","score":90,"confidence":"Condicionada a fonte","why":"Correspondencia exata de SHA-256 com lista fornecida pelo operador; a confiabilidade depende da origem.","recommendation":"Validar a procedencia do indicador e encaminhar para analise autorizada."},
+ {"id":"SEC-LOG-001","item":"Evento de limpeza de log","score":40,"confidence":"Alta para o evento","why":"Registro de limpeza; pode decorrer de manutencao legitima.","recommendation":"Correlacionar com manutencoes autorizadas."},
+ {"id":"SEC-COR-001","item":"Multiplas protecoes simultaneamente reduzidas","score":75,"confidence":"Moderada","why":"Firewall e Defender reduzidos ao mesmo tempo; contexto da politica ainda necessario.","recommendation":"Revisar protecoes conjuntamente."},
+ {"id":"SEC-SMB-001","item":"SMBv1 habilitado","score":65,"confidence":"Alta","why":"Protocolo legado habilitado.","recommendation":"Avaliar desativacao com administrador, sem alteracao automatica."},
+ {"id":"SEC-UAC-001","item":"UAC desativado","score":65,"confidence":"Alta","why":"EnableLUA igual a zero.","recommendation":"Revisar politica de controle de contas."}
+]

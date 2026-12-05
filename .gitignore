@@ -1,0 +1,26 @@
+# Relatórios locais (podem conter dados sensíveis)
+[Rr]elatorios/
+[Rr]elatórios/
+Dados.json
+Dados(*).json
+Dados (*).json
+Relatorio.html
+!/Templates/Relatorio.html
+Ocorrencias.csv
+Execucao.log
+SHA256.txt
+
+# Arquivos locais e temporários
+*.log
+*.tmp
+*.bak
+.env
+.env.*
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Pacotes de distribuição
+*.zip

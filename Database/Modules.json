@@ -1,0 +1,578 @@
+﻿[
+  {
+    "id": 1,
+    "name": "Sistema operacional",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 2,
+    "name": "CPU",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 3,
+    "name": "Memoria",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 4,
+    "name": "Placa-mae e BIOS",
+    "timeout": 55,
+    "stable": true
+  },
+  {
+    "id": 5,
+    "name": "Video",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 6,
+    "name": "Discos fisicos",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 7,
+    "name": "Saude de armazenamento",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 8,
+    "name": "Contadores de armazenamento",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 9,
+    "name": "Particoes e volumes",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 10,
+    "name": "Bateria",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 11,
+    "name": "Interfaces de rede",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 12,
+    "name": "DNS e rotas",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 13,
+    "name": "TCP e UDP locais",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 14,
+    "name": "Programas instalados",
+    "timeout": 55,
+    "stable": true
+  },
+  {
+    "id": 15,
+    "name": "Aplicativos da Microsoft Store (usuario atual)",
+    "timeout": 55,
+    "stable": true
+  },
+  {
+    "id": 16,
+    "name": "Processos",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 17,
+    "name": "Servicos",
+    "timeout": 55,
+    "stable": true
+  },
+  {
+    "id": 18,
+    "name": "Inicializacao",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 19,
+    "name": "Tarefas agendadas",
+    "timeout": 55,
+    "stable": true
+  },
+  {
+    "id": 20,
+    "name": "Contas locais",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 21,
+    "name": "Administradores locais",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 22,
+    "name": "Antivirus Defender",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 23,
+    "name": "Firewall",
+    "timeout": 55,
+    "stable": true
+  },
+  {
+    "id": 24,
+    "name": "UAC",
+    "timeout": 55,
+    "stable": true
+  },
+  {
+    "id": 25,
+    "name": "TPM",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 26,
+    "name": "Secure Boot",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 27,
+    "name": "BitLocker",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 28,
+    "name": "Dispositivos conectados",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 29,
+    "name": "USB conectado",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 30,
+    "name": "Drivers",
+    "timeout": 55,
+    "stable": true
+  },
+  {
+    "id": 31,
+    "name": "Atualizacoes instaladas (QFE)",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 32,
+    "name": "Eventos de sistema e aplicativos",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 33,
+    "name": "Indicadores de diagnostico",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 34,
+    "name": "Produtos de seguranca registrados",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 35,
+    "name": "Politica de auditoria",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 36,
+    "name": "Estado de logs",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 37,
+    "name": "Hashes de executaveis ativos (offline)",
+    "timeout": 180,
+    "stable": false
+  },
+  {
+    "id": 38,
+    "name": "Estado de seguranca baseado em virtualizacao",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 39,
+    "name": "Recursos opcionais do Windows",
+    "timeout": 55,
+    "stable": true
+  },
+  {
+    "id": 40,
+    "name": "Configuracao SMB",
+    "timeout": 55,
+    "stable": true
+  },
+  {
+    "id": 41,
+    "name": "Configuracao de memoria virtual",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 42,
+    "name": "Integridade de drivers",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 43,
+    "name": "Eventos agregados por origem",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 44,
+    "name": "Analise de firewall",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 45,
+    "name": "Analise de antivirus",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 46,
+    "name": "Analise UAC e SMB",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 47,
+    "name": "Analise de armazenamento",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 48,
+    "name": "Arvore de processos (sem argumentos privados)",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 49,
+    "name": "Eventos de instalacao de servicos",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 50,
+    "name": "Limpeza de registros",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 51,
+    "name": "Eventos Defender",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 52,
+    "name": "Sysmon (se instalado)",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 53,
+    "name": "Cronologia de eventos tecnicos",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 54,
+    "name": "Area de trabalho remota",
+    "timeout": 55,
+    "stable": true
+  },
+  {
+    "id": 55,
+    "name": "Compartilhamentos SMB",
+    "timeout": 55,
+    "stable": true
+  },
+  {
+    "id": 56,
+    "name": "Firewall regras ativas agregadas",
+    "timeout": 55,
+    "stable": true
+  },
+  {
+    "id": 57,
+    "name": "Certificados publicos do sistema (metadados)",
+    "timeout": 55,
+    "stable": true
+  },
+  {
+    "id": 58,
+    "name": "Estado de logs de seguranca",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 59,
+    "name": "Falhas de autenticacao agregadas",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 60,
+    "name": "Alteracoes administrativas (metadados)",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 61,
+    "name": "Mitigacoes do sistema",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 62,
+    "name": "Estado de atualizacao local",
+    "timeout": 55,
+    "stable": true
+  },
+  {
+    "id": 63,
+    "name": "Configuracoes de protecao Defender",
+    "timeout": 55,
+    "stable": true
+  },
+  {
+    "id": 64,
+    "name": "Estado de dispositivos problematicos",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 65,
+    "name": "Integridade de volumes",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 66,
+    "name": "Adaptadores e erros de rede",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 67,
+    "name": "Estado de virtualizacao",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 68,
+    "name": "Configuracao de protecao de credenciais (estado)",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 69,
+    "name": "Hashes de binarios selecionados",
+    "timeout": 180,
+    "stable": false
+  },
+  {
+    "id": 70,
+    "name": "Estado da lista offline de indicadores",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 71,
+    "name": "Correlacao de protecoes",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 72,
+    "name": "Cobertura dos logs",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 73,
+    "name": "Firewall: regras de entrada permitidas",
+    "timeout": 55,
+    "stable": true
+  },
+  {
+    "id": 74,
+    "name": "Firewall: perfis ativos",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 75,
+    "name": "SMB: controle de acesso agregado",
+    "timeout": 55,
+    "stable": true
+  },
+  {
+    "id": 76,
+    "name": "Certificados raiz: validade temporal",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 77,
+    "name": "Windows Update: eventos locais",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 78,
+    "name": "Energia: planos locais",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 79,
+    "name": "Bateria: capacidade informada pelo firmware",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 80,
+    "name": "Desempenho: amostra de CPU e memoria",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 81,
+    "name": "Desempenho: amostra de disco",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 82,
+    "name": "Baseline local: parametros de seguranca",
+    "timeout": 55,
+    "stable": true
+  },
+  {
+    "id": 83,
+    "name": "Protecao de volume do sistema",
+    "timeout": 55,
+    "stable": true
+  },
+  {
+    "id": 84,
+    "name": "Configuracao de inicializacao do sistema",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 85,
+    "name": "Falhas de armazenamento nos eventos",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 86,
+    "name": "Inventario de componentes de rede",
+    "timeout": 55,
+    "stable": true
+  },
+  {
+    "id": 87,
+    "name": "Configuracao de criptografia TLS local",
+    "timeout": 55,
+    "stable": true
+  },
+  {
+    "id": 88,
+    "name": "Integridade: DLLs tecnicas adicionais",
+    "timeout": 180,
+    "stable": false
+  },
+  {
+    "id": 89,
+    "name": "Servicos: distribuicao de estados",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 90,
+    "name": "Diagnostico de atualizacao: reinicio pendente",
+    "timeout": 55,
+    "stable": true
+  },
+  {
+    "id": 91,
+    "name": "Inventario de edicao e build local",
+    "timeout": 55,
+    "stable": true
+  },
+  {
+    "id": 92,
+    "name": "Inventario de mitigacoes de virtualizacao",
+    "timeout": 55,
+    "stable": true
+  },
+  {
+    "id": 93,
+    "name": "Configuracao de compartilhamento e assinatura SMB",
+    "timeout": 55,
+    "stable": true
+  },
+  {
+    "id": 94,
+    "name": "Permissoes de diretorios tecnicos selecionados",
+    "timeout": 55,
+    "stable": false
+  },
+  {
+    "id": 95,
+    "name": "Estado de recursos de seguranca do Windows",
+    "timeout": 55,
+    "stable": true
+  },
+  {
+    "id": 96,
+    "name": "Eventos de integridade de codigo",
+    "timeout": 55,
+    "stable": false
+  }
+]
