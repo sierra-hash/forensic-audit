@@ -1,0 +1,2 @@
+# Um SHA256 por linha. Inclua somente indicadores de fonte confiavel.
+# Lista inicial vazia.
